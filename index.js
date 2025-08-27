@@ -1,14 +1,34 @@
 // Initialize the invoice
 document.addEventListener("DOMContentLoaded", () => {
   // Set current date
-  const today = new Date().toISOString().split("T")[0]
-  document.getElementById("invoiceDate").value = today
-  document.getElementById("signatureDate").textContent = formatDate(new Date())
+  // Helper function to format date as DD/MM/YYYY
+function formatDate(date) {
+  const day = String(date.getDate()).padStart(2, "0")
+  const month = String(date.getMonth() + 1).padStart(2, "0")
+  const year = date.getFullYear()
+  return `${day}/${month}/${year}`
+}
 
-  // Set due date (30 days from today)
-  const dueDate = new Date()
-  dueDate.setDate(dueDate.getDate() + 30)
-  document.getElementById("dueDate").value = dueDate.toISOString().split("T")[0]
+// Set today's date
+const today = new Date()
+document.getElementById("invoiceDate").value = formatDate(today)
+document.getElementById("signatureDate").textContent = formatDate(today)
+
+// Set due date (30 days from today)
+const dueDate = new Date()
+dueDate.setDate(dueDate.getDate() + 30)
+document.getElementById("dueDate").value = formatDate(dueDate)
+
+
+ flatpickr("#invoiceDate", {
+    dateFormat: "d/m/Y", // Day first
+    defaultDate: new Date()
+  });
+
+  flatpickr("#dueDate", {
+    dateFormat: "d/m/Y",
+    defaultDate: new Date().fp_incr(30) // 30 days later
+  });
 
   // Add event listeners for calculation
   addCalculationListeners()
@@ -16,6 +36,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initial calculation
   calculateTotals()
 })
+
+
 
 function formatDate(date) {
   const options = { year: "numeric", month: "long", day: "numeric" }
@@ -75,11 +97,11 @@ function calculateTotals() {
   const grandTotalRiel = grandTotal * exchangeRate
 
   // Update display
-  document.getElementById("subtotal").textContent = `$${subtotal.toFixed(2)}`
-  document.getElementById("deposit").textContent = `$${deposit.toFixed(2)}`
-  document.getElementById("vat").textContent = `$${vat.toFixed(2)}`
-  document.getElementById("grandTotal").textContent = `$${grandTotal.toFixed(2)}`
-  document.getElementById("grandTotalRiel").textContent = `៛ ${grandTotalRiel.toLocaleString()}`
+  document.getElementById("subtotal").textContent = `         $    ${subtotal.toFixed(2)}`
+  document.getElementById("deposit").textContent = `          $    ${deposit.toFixed(2)}`
+  document.getElementById("vat").textContent = `               $   ${vat.toFixed(2)}`
+  document.getElementById("grandTotal").textContent = `         $   ${grandTotal.toFixed(2)}`
+  document.getElementById("grandTotalRiel").textContent = `៛        ${grandTotalRiel.toLocaleString()}`
 }
 
 function addRow() {
@@ -88,12 +110,12 @@ function addRow() {
   const newRow = document.createElement("tr")
   newRow.className = "invoice-row"
   newRow.innerHTML = `
-        <td>${rowCount}</td>
+        <td style="text-align: center;">${rowCount}</td>
         <td><input type="text" class="item-input" placeholder="Enter item name"></td>
         <td><textarea class="desc-input" placeholder="Enter description"></textarea></td>
         <td><input type="number" class="qty-input" value="1" min="0"></td>
-        <td><input type="number" class="rate-input" value="0.00" min="0" step="0.01"></td>
-        <td class="amount-cell" style="margin-top:5px;">$0.00</td>
+        <td><span class="currency" style="margin-left:20px;">$</span><input type="number" class="rate-input" value="0.00" min="0" step="0.01"></td>
+        <td class="amount-cell" style=" margin-right:20px;"><span class="currency">$</span>0.00</td>
         <td class="no-print"><button class="remove-btn" onclick="removeRow(this)">Remove</button></td>
     `
   tbody.appendChild(newRow)
@@ -130,10 +152,23 @@ function printInvoice() {
   }, 1000)
 }
 
-// Add keyboard shortcut for printing
-document.addEventListener("keydown", (e) => {
-  if (e.ctrlKey && e.key === "p") {
-    e.preventDefault()
-    printInvoice()
+  function addRow() {
+    const grid = document.getElementById("totalsGrid");
+    const row = document.createElement("div");
+    row.className = "total-row";
+    row.innerHTML = `
+      <span contenteditable="true">New Item:</span>
+      <span>
+        $<input type="number" value="0.00" class="editable" />
+        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+      </span>
+    `;
+    grid.appendChild(row);
   }
-})
+
+  function removeRow(button) {
+    const row = button.closest(".total-row");
+    row.remove();
+  }
+
+        

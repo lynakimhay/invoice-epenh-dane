@@ -1,21 +1,25 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tax Invoice - E PENH CO., LTD</title>
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Battambang&display=swap" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
 </head>
+
 <body>
     <div class="invoice-container">
         <!-- Header Section -->
         <header class="invoice-header">
             <div class="logo-section">
-               <img src="images.jfif" alt="ePenh Logo" class="logo" style="width: 20%;" height="55%" />
+                <img src="images.png" alt="ePenh Logo" class="logo" style="width: 20%;" height="55%" />
                 <div class="company-details">
-                    <h2 style="margin-left: 30px;">អុី​ <strong>ពេញ</strong> ខូ អិលធីឌី<br>E <strong>PENH</strong> CO., LTD</h2>
+                    <img src="image-epenh.png" alt="E PENH CO., LTD" style="margin-left: 30px; height: 70px;">
+
                     <div class="company-info">
                         <p>លេខអត្តសញ្ញណកម្ម អតប (VAT TIN): K003-901501072</p>
                         <p>អាសយដ្ឋាន #61 អឺអូហ្សិត ផ្លូវ 240 សង្កាត់តុមុខ ខណ្ឌដូនពេញ រាជធានីភ្នំពេញ</p>
@@ -25,47 +29,54 @@
                     </div>
                 </div>
             </div>
-            <h1 class="invoice-title">វិក្កយបត្រអាករ / Tax Invoice</h1>
-            <div class="attend-to">បញ្ជូនទៅ / Attend To:</div>
+            <img src="images-word1.png" alt="ePenh Logo" class="logo-1"
+                style="display: block; margin-left: 37%; width: 42%; height: 65%;" />
+            <div class="attend-to">ជូនចំពោះ | Attend To:</div>
         </header>
         <!-- Customer Information Section -->
         <section class="customer-info">
             <div class="info-grid">
-                <div class="info-row">
-                    <label>អតិថិជនឈ្មោះ/Customer Name:</label>
+                <div class="info-row-1">
+                    <label>អតិថិជនឈ្មោះ/<span class="customer-name">Customer Name:</span></label>
                     <input type="text" class="editable-field" placeholder="Enter customer name">
                 </div>
-                <div class="info-row">
-                    <label>កាលបរិច្ឆេទវិក្កយបត្រ/Invoice Date:</label>
-                    <input type="date" class="editable-field" id="invoiceDate">
+                <div class="info-row-2">
+                    <label class="invoice-data">កាលបរិច្ឆេទវិក្កយបត្រ/
+                        <span class="invoice-date-1">Invoice Date:</span>
+                    </label>
+                    <input type="text" class="editable-field" id="invoiceDate" placeholder="DD/MM/YYYY">
                 </div>
-                <div class="info-row">
-                    <label>មុខតំណែង/Position Title:</label>
+                <div class="info-row-3">
+                    <label>មុខតំណែង/<span class="postion-title">Position Title:</span></label>
                     <input type="text" class="editable-field" placeholder="Enter position">
                 </div>
-                <div class="info-row">
-                    <label>ថ្ងៃផុតកំណត់/Due Date:</label>
-                    <input type="date" class="editable-field" id="dueDate">
+
+                <div class="info-row-4">
+                    <label class="due-date">ថ្ងៃផុតកំណត់/
+                        <span class="due-date-1">Due Date:</span>
+                    </label>
+                    <input type="text" class="editable-field-1" id="dueDate" placeholder="DD/MM/YYYY">
                 </div>
-                <div class="info-row">
-                    <label>ឈ្មោះក្រុមហ៊ុន/Company Name:</label>
-                    <input type="text" class="editable-field" value="SOMA PROPERTIES AND DEVELOPMENT CO.,LTD">
+                <div class="info-row-5">
+                    <label>ឈ្មោះក្រុមហ៊ុន/<span class="company-name">Company Name:</span></label>
+                    <input type="text" class="editable-field-3" value="SOMA PROPERTIES AND DEVELOPMENT CO.,LTD">
                 </div>
-                <div class="info-row">
-                    <label>លេខរៀងវិក្កយបត្រ/Invoice No:</label>
-                    <input type="text" class="editable-field" value="TINV-2024-0088">
+                <div class="info-row-6">
+                    <label class="invoice-no">លេខរៀងវិក្កយបត្រ/<span class="invoice-no-1">Invoice No:</span></label>
+                    <input type="text" class="editable-field-2" value="TINV-2024-0088">
                 </div>
-                <div class="info-row">
-                    <label>លេខអត្តសញ្ញាណកម្ម អតប (VAT TIN):</label>
+                <div class="info-row-7">
+                    <label>លេខអត្តសញ្ញាណកម្ម អតប <span class="vat-tin">(VAT TIN):</span> </label>
                     <input type="text" class="editable-field" value="L001-901907078">
                 </div>
-                <div class="info-row">
-                    <label>លេខទូរស័ព្ទ/Phone Number:</label>
+                <div class="info-row-8">
+                    <label class="phone-number">លេខទូរស័ព្ទ/<span class="phone-number-1">Phone Number:</span></label>
                     <input type="text" class="editable-field" placeholder="Enter phone number">
                 </div>
-                <div class="info-row full-width">
-                    <label>អាសយដ្ឋានក្រុមហ៊ុន/Company Address:</label>
-                    <input type="text" class="editable-field" value="#94 អាគារ The Commune ខណ្ឌជ្រោយចង្វារ ខេត្តភ្នំពេញ">
+                <div class="info-row-9 full-width">
+                    <label>អាសយដ្ឋានក្រុមហ៊ុន/<span class="company-address">Company:</span></label>
+                    <input type="text" class="editable-field-4"
+                        value="#94 អាគារ The Commune ខណ្ឌជ្រោយចង្វារ ខេត្តភ្នំពេញ">
                 </div>
             </div>
         </section>
@@ -75,16 +86,16 @@
                 <tr>
                     <th>ល.រ<br>#</th>
                     <th>ធាតុ<br>Item</th>
-                    <th>បរិយាយ<br>Description</th>
-                    <th>ចំនួន<br>QTY</th>
-                    <th>តម្លៃឯកតា<br>Fee Rate</th>
-                    <th>ថ្លៃសរុប<br>Amount</th>
+                    <th style="width: 32%;">បរិយាយ<br>Description</th>
+                    <th style="width: 10%;">ចំនួន<br>QTY</th>
+                    <th style="width: 15%;">តម្លៃឯកតា<br>Fee Rate</th>
+                    <th style="width: 15%;">ថ្លៃសរុប<br>Amount</th>
                     <th class="no-print">Action</th>
                 </tr>
             </thead>
             <tbody id="invoiceItems">
                 <tr class="invoice-row">
-                    <td>1</td>
+                    <td style="text-align: center;">1</td>
                     <td><input type="text" class="item-input" value="Room Tablets"></td>
                     <td><textarea class="desc-input">- Vivo 2022 Or T-Mobile Spec's
 - MTK 8168A
@@ -98,26 +109,31 @@
 - Room Service App
 - General Things as needed</textarea></td>
                     <td><input type="number" class="qty-input" value="70" min="0"></td>
-                    <td><input type="number" class="rate-input" value="265.00" min="0" step="0.01"></td>
-                    <td class="amount-cell">$18,550.00</td>
+                    <td><span class="currency">$</span><input type="number" class="rate-input" value="265.00" min="0"
+                            step="0.01"></td>
+                    <td class="amount-cell"><span class="currency">$</span> 18,550.00</td>
                     <td class="no-print"><button class="remove-btn" onclick="removeRow(this)">Remove</button></td>
                 </tr>
                 <tr class="invoice-row">
-                    <td>2</td>
+                    <td style="text-align: center;">2</td>
                     <td><input type="text" class="item-input" value="Without Battery"></td>
-                    <td><textarea class="desc-input">without battery --new increase update motherboard, new mic system and new update speaker</textarea></td>
+                    <td><textarea
+                            class="desc-input">without battery --new increase update motherboard, new mic system and new update speaker</textarea>
+                    </td>
                     <td><input type="number" class="qty-input" value="70" min="0"></td>
-                    <td><input type="number" class="rate-input" value="42.00" min="0" step="0.01"></td>
-                    <td class="amount-cell">$2,940.00</td>
+                    <td><span class="currency">$</span><input type="number" class="rate-input" value="42.00" min="0"
+                            step="0.01"></td>
+                    <td class="amount-cell"><span class="currency">$</span> 2,940.00</td>
                     <td class="no-print"><button class="remove-btn" onclick="removeRow(this)">Remove</button></td>
                 </tr>
                 <tr class="invoice-row">
-                    <td>3</td>
+                    <td style="text-align: center;">3</td>
                     <td><input type="text" class="item-input" value="Discount"></td>
                     <td><textarea class="desc-input"></textarea></td>
                     <td><input type="number" class="qty-input" value="1" min="0"></td>
-                    <td><input type="number" class="rate-input" value="-1504.30" step="0.01"></td>
-                    <td class="amount-cell">($1,504.30)</td>
+                    <td><span class="currency">$</span><input type="number" class="rate-input" value="1504.30"
+                            step="0.01"></td>
+                    <td class="amount-cell"><span class="currency">$</span> (1,504.30)</td>
                     <td class="no-print"><button class="remove-btn" onclick="removeRow(this)">Remove</button></td>
                 </tr>
             </tbody>
@@ -127,30 +143,49 @@
         </div>
         <!-- Totals Section -->
         <div class="totals-section">
-            <div class="totals-grid">
+            <div class="totals-grid" id="totalsGrid">
                 <div class="total-row">
-                    <label>សរុប/Total:</label>
-                    <span id="subtotal">$19,985.70</span>
+                    <span contenteditable="true">តម្លៃសរុប/Total:</span>
+                    <span>
+                        $<input type="number" value="19985.70" class="editable" />
+                        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+                    </span>
                 </div>
                 <div class="total-row">
-                    <label>Deposit 60%:</label>
-                    <span id="deposit">$11,991.42</span>
+                    <span contenteditable="true">Deposit 60%:</span>
+                    <span>
+                        $<input type="number" value="11991.42" class="editable" />
+                        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+                    </span>
                 </div>
                 <div class="total-row">
-                    <label>អាករលើតម្លៃបន្ថែម 10%/VAT 10%:</label>
-                    <span id="vat">$1,199.14</span>
+                    <span contenteditable="true">អាករលើតម្លៃបន្ថែម 10%/VAT 10%:</span>
+                    <span>
+                        $<input type="number" value="1199.14" class="editable" />
+                        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+                    </span>
                 </div>
                 <div class="total-row grand-total">
-                    <label>សរុបរួមជាដុល្លារ/Grand Total (USD):</label>
-                    <span id="grandTotal">$13,190.56</span>
+                    <span contenteditable="true" style="font-weight: bold;">សរុបរួមជាដុល្លារ/Grand Total (USD):</span>
+                    <span>
+                        $<input type="number" value="13190.56" class="editable" />
+                        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+                    </span>
                 </div>
                 <div class="total-row">
-                    <label>សរុបធំជារៀល/Grand Total (៛):</label>
-                    <span id="grandTotalRiel">៛ 53,012,869</span>
+                    <span contenteditable="true" style="font-weight: bold;">សរុបរួមជារៀល/Grand Total (៛):</span>
+                    <span>
+                        ៛<input type="text" value="៛ 53,012,869" class="editable" />
+                        <button onclick="removeRow(this)" class="remove-btn">✖</button>
+                    </span>
                 </div>
             </div>
-           
         </div>
+
+        <div class="table-actions">
+            <button onclick="addRow()" class="add-btn">Add New Item</button>
+        </div>
+
         <!-- Notes and Bank Information -->
         <section class="notes-section">
             <h3>កំណត់ចំណាំ / Notes</h3>
@@ -169,9 +204,13 @@
                     <div class="signature-line">
                         <p>Name: Hay Dane</p>
                         <p>Position: Accounting</p>
+                        <p>
                         <p>Date: <span id="signatureDate"></span></p>
+                        </p>
                     </div>
+                    
                 </div>
+                
                 <div class="signature-block3">
                     <h4>ហត្ថលេខា និង ត្រា</h4>
                     <p>Signature and Stamp</p>
@@ -195,11 +234,14 @@
                 <p>Note: Original invoice for customer, copied invoice for seller.</p>
             </div>
         </section>
+
     </div>
     <!-- Print Button -->
     <div class="print-controls">
         <button onclick="printInvoice()" class="print-btn">🖨️ Print Invoice</button>
     </div>
+    
     <script src="index.js"></script>
 </body>
+
 </html>

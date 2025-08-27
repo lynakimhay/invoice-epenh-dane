@@ -1,0 +1,1442 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="MasterList">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="templateunkid" type="xs:int" minOccurs="0" />
+                <xs:element name="template_type" type="xs:int" minOccurs="0" />
+                <xs:element name="alias" type="xs:string" minOccurs="0" />
+                <xs:element name="name" type="xs:string" minOccurs="0" />
+                <xs:element name="pagesetting" type="xs:string" minOccurs="0" />
+                <xs:element name="sectionsetting" type="xs:string" minOccurs="0" />
+                <xs:element name="templatesetting" type="xs:string" minOccurs="0" />
+                <xs:element name="isdefault" type="xs:boolean" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="TranList">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="templatetranunkid" type="xs:int" minOccurs="0" />
+                <xs:element name="templateunkid" type="xs:int" minOccurs="0" />
+                <xs:element name="value" type="xs:string" minOccurs="0" />
+                <xs:element name="fieldunkid" type="xs:int" minOccurs="0" />
+                <xs:element name="name1" type="xs:string" minOccurs="0" />
+                <xs:element name="name2" type="xs:string" minOccurs="0" />
+                <xs:element name="name" type="xs:string" minOccurs="0" />
+                <xs:element name="section" type="xs:int" minOccurs="0" />
+                <xs:element name="field_type" type="xs:int" minOccurs="0" />
+                <xs:element name="x" type="xs:int" minOccurs="0" />
+                <xs:element name="y" type="xs:int" minOccurs="0" />
+                <xs:element name="width" type="xs:int" minOccurs="0" />
+                <xs:element name="height" type="xs:int" minOccurs="0" />
+                <xs:element name="align" type="xs:int" minOccurs="0" />
+                <xs:element name="font" type="xs:string" minOccurs="0" />
+                <xs:element name="size" type="xs:int" minOccurs="0" />
+                <xs:element name="style" type="xs:int" minOccurs="0" />
+                <xs:element name="forecolor" type="xs:int" minOccurs="0" />
+                <xs:element name="backcolor" type="xs:int" minOccurs="0" />
+                <xs:element name="visible" type="xs:boolean" minOccurs="0" />
+                <xs:element name="AUD" type="xs:string" minOccurs="0" />
+                <xs:element name="languageid" type="xs:int" minOccurs="0" />
+                <xs:element name="currencyid" type="xs:int" minOccurs="0" />
+                <xs:element name="formula" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <MasterList>
+    <templateunkid>9</templateunkid>
+    <template_type>1</template_type>
+    <alias>PC</alias>
+    <name>Receipt for HM Grand Central Hotel</name>
+    <pagesetting>287.999999999991|600.944881889745|1|0|0|0#1;1#1;2#1;3#1;4#1|76.2|159|0#1;1#1;2#1;3#1;4#1</pagesetting>
+    <sectionsetting>92|131|35|278|54|False|True|False|False|False|False|0|0|0|False|0|0|0|False|False|0</sectionsetting>
+    <templatesetting>1|False|False||||False|1|2|False|0|True|||Tahoma|12|0|0|False|False|False|False|2|ZT|ZT|ST|False|False|111|False|1|False</templatesetting>
+    <isdefault>false</isdefault>
+  </MasterList>
+  <TranList>
+    <templatetranunkid>365</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Receipt No: </value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>0</y>
+    <width>72</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>366</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Table:</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>167</x>
+    <y>0</y>
+    <width>40</width>
+    <height>27</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>412</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Discount Percentage</value>
+    <fieldunkid>103015</fieldunkid>
+    <name1>Discount Percentage</name1>
+    <name2>Discount Percentage</name2>
+    <name>Discount Percentage</name>
+    <section>3</section>
+    <field_type>1</field_type>
+    <x>107</x>
+    <y>0</y>
+    <width>59</width>
+    <height>35</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>372</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Sub Total (USD):</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>0</y>
+    <width>99</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>373</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Formula</value>
+    <fieldunkid>104050</fieldunkid>
+    <name1>Formula</name1>
+    <name2>Formula</name2>
+    <name>Formula</name>
+    <section>4</section>
+    <field_type>6</field_type>
+    <x>192</x>
+    <y>0</y>
+    <width>90</width>
+    <height>25</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+    <formula>AQAAAAAAAAAAAA==</formula>
+  </TranList>
+  <TranList>
+    <templatetranunkid>426</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Signature: _____________________________</value>
+    <fieldunkid>105001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>5</section>
+    <field_type>0</field_type>
+    <x>2</x>
+    <y>1</y>
+    <width>231</width>
+    <height>32</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>375</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>187</x>
+    <y>1</y>
+    <width>20</width>
+    <height>25</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>376</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Receipt #</value>
+    <fieldunkid>102002</fieldunkid>
+    <name1>Receipt #</name1>
+    <name2>Receipt #</name2>
+    <name>Receipt #</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>62</x>
+    <y>1</y>
+    <width>40</width>
+    <height>23</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>377</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Table #</value>
+    <fieldunkid>102003</fieldunkid>
+    <name1>Table #</name1>
+    <name2>Table #</name2>
+    <name>Table #</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>217</x>
+    <y>1</y>
+    <width>64</width>
+    <height>21</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>432</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>FISHING HUB</value>
+    <fieldunkid>101002</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>1</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>1</y>
+    <width>282</width>
+    <height>35</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>12</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>369</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Quantity</value>
+    <fieldunkid>103004</fieldunkid>
+    <name1>Quantity</name1>
+    <name2>Quantity</name2>
+    <name>Quantity</name>
+    <section>3</section>
+    <field_type>1</field_type>
+    <x>164</x>
+    <y>2</y>
+    <width>31</width>
+    <height>31</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>370</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Rate</value>
+    <fieldunkid>103006</fieldunkid>
+    <name1>Rate</name1>
+    <name2>Rate</name2>
+    <name>Rate</name>
+    <section>3</section>
+    <field_type>1</field_type>
+    <x>194</x>
+    <y>3</y>
+    <width>35</width>
+    <height>25</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>380</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Item Name</value>
+    <fieldunkid>103002</fieldunkid>
+    <name1>Item Name</name1>
+    <name2>Item Name</name2>
+    <name>Item Name</name>
+    <section>3</section>
+    <field_type>4</field_type>
+    <x>0</x>
+    <y>3</y>
+    <width>111</width>
+    <height>26</height>
+    <align>16</align>
+    <font>Microsoft Sans Serif</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>371</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Formula</value>
+    <fieldunkid>103028</fieldunkid>
+    <name1>Formula</name1>
+    <name2>Formula</name2>
+    <name>Formula</name>
+    <section>3</section>
+    <field_type>6</field_type>
+    <x>229</x>
+    <y>4</y>
+    <width>45</width>
+    <height>25</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+    <formula>AQAAAAAAAAAAAA==</formula>
+  </TranList>
+  <TranList>
+    <templatetranunkid>379</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Discount (USD):</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>20</y>
+    <width>100</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>410</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Total Item Discount</value>
+    <fieldunkid>104003</fieldunkid>
+    <name1>Total Item Discount</name1>
+    <name2>Total Item Discount</name2>
+    <name>Total Item Discount</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>210</x>
+    <y>21</y>
+    <width>71</width>
+    <height>26</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>383</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Cashier:</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>22</y>
+    <width>53</width>
+    <height>23</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>384</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Date:</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>168</x>
+    <y>23</y>
+    <width>40</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>385</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Date</value>
+    <fieldunkid>102005</fieldunkid>
+    <name1>Date</name1>
+    <name2>Date</name2>
+    <name>Date</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>211</x>
+    <y>23</y>
+    <width>68</width>
+    <height>24</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>386</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Printed By</value>
+    <fieldunkid>102017</fieldunkid>
+    <name1>Printed By</name1>
+    <name2>Printed By</name2>
+    <name>Printed By</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>49</x>
+    <y>23</y>
+    <width>64</width>
+    <height>21</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>387</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>179</x>
+    <y>23</y>
+    <width>29</width>
+    <height>22</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>471</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>_________________________________________</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>30</y>
+    <width>279</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>473</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Saracen Bay , Koh Rong Samloem, Preah Sihanouk</value>
+    <fieldunkid>101002</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>1</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>31</y>
+    <width>282</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>374</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Thank You! Please come again!</value>
+    <fieldunkid>105001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>5</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>33</y>
+    <width>282</width>
+    <height>20</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>392</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Seat In:</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>44</y>
+    <width>47</width>
+    <height>26</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>393</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Seat Out:</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>157</x>
+    <y>45</y>
+    <width>56</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>394</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Open Table Time</value>
+    <fieldunkid>102030</fieldunkid>
+    <name1>Open Table Time</name1>
+    <name2>Open Table Time</name2>
+    <name>Open Table Time</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>47</x>
+    <y>45</y>
+    <width>84</width>
+    <height>24</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>395</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Settle Time</value>
+    <fieldunkid>102031</fieldunkid>
+    <name1>Settle Time</name1>
+    <name2>Settle Time</name2>
+    <name>Settle Time</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>210</x>
+    <y>46</y>
+    <width>73</width>
+    <height>24</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>463</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Service Charge (Inclu) 7%</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>4</x>
+    <y>58</y>
+    <width>139</width>
+    <height>29</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>469</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>184</x>
+    <y>59</y>
+    <width>23</width>
+    <height>32</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>403</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>RECEIPT</value>
+    <fieldunkid>101002</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>1</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>60</y>
+    <width>282</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>464</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Tax 1 Amount</value>
+    <fieldunkid>104006</fieldunkid>
+    <name1>Tax 1 Amount</name1>
+    <name2>Tax 1 Amount</name2>
+    <name>Tax 1 Amount</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>195</x>
+    <y>61</y>
+    <width>84</width>
+    <height>26</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>399</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Payment Type</value>
+    <fieldunkid>102034</fieldunkid>
+    <name1>Payment Type</name1>
+    <name2>Payment Type</name2>
+    <name>Payment Type</name>
+    <section>2</section>
+    <field_type>1</field_type>
+    <x>0</x>
+    <y>73</y>
+    <width>269</width>
+    <height>32</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>470</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>188</x>
+    <y>86</y>
+    <width>20</width>
+    <height>32</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>465</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>VAT (Inclu) 10%</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>3</x>
+    <y>88</y>
+    <width>150</width>
+    <height>29</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>467</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Tax 2 Amount</value>
+    <fieldunkid>104007</fieldunkid>
+    <name1>Tax 2 Amount</name1>
+    <name2>Tax 2 Amount</name2>
+    <name>Tax 2 Amount</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>182</x>
+    <y>92</y>
+    <width>100</width>
+    <height>26</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>400</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Description</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>103</y>
+    <width>100</width>
+    <height>30</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>401</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Qty</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>144</x>
+    <y>105</y>
+    <width>40</width>
+    <height>28</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>402</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Price</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>181</x>
+    <y>106</y>
+    <width>40</width>
+    <height>27</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>411</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Dis.</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>111</x>
+    <y>107</y>
+    <width>34</width>
+    <height>25</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>468</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>________________________________________</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>107</y>
+    <width>280</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>404</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Amount</value>
+    <fieldunkid>102001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>2</section>
+    <field_type>0</field_type>
+    <x>219</x>
+    <y>110</y>
+    <width>61</width>
+    <height>21</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>10</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>390</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>187</x>
+    <y>126</y>
+    <width>20</width>
+    <height>25</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>391</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Net Payable</value>
+    <fieldunkid>104012</fieldunkid>
+    <name1>Net Payable</name1>
+    <name2>Net Payable</name2>
+    <name>Net Payable</name>
+    <section>4</section>
+    <field_type>5</field_type>
+    <x>192</x>
+    <y>126</y>
+    <width>90</width>
+    <height>25</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>389</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Grand Total (USD):</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>4</x>
+    <y>129</y>
+    <width>100</width>
+    <height>25</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>415</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Money Tendered</value>
+    <fieldunkid>104013</fieldunkid>
+    <name1>Money Tendered</name1>
+    <name2>Money Tendered</name2>
+    <name>Money Tendered</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>216</x>
+    <y>152</y>
+    <width>66</width>
+    <height>32</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>416</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>187</x>
+    <y>153</y>
+    <width>29</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>413</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Money Received (USD):</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>1</x>
+    <y>155</y>
+    <width>132</width>
+    <height>29</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>405</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Money Return (USD):</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>2</x>
+    <y>183</y>
+    <width>118</width>
+    <height>32</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>418</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>$</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>190</x>
+    <y>184</y>
+    <width>22</width>
+    <height>32</height>
+    <align>32</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>417</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Money Return</value>
+    <fieldunkid>104014</fieldunkid>
+    <name1>Money Return</name1>
+    <name2>Money Return</name2>
+    <name>Money Return</name>
+    <section>4</section>
+    <field_type>5</field_type>
+    <x>210</x>
+    <y>187</y>
+    <width>71</width>
+    <height>29</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>1</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>435</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Room</value>
+    <fieldunkid>104020</fieldunkid>
+    <name1>Room</name1>
+    <name2>Room</name2>
+    <name>Room</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>80</x>
+    <y>215</y>
+    <width>57</width>
+    <height>32</height>
+    <align>64</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>459</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Room Number: ________________________________</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>216</y>
+    <width>254</width>
+    <height>32</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>462</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Guest</value>
+    <fieldunkid>104019</fieldunkid>
+    <name1>Guest</name1>
+    <name2>Guest</name2>
+    <name>Guest</name>
+    <section>4</section>
+    <field_type>1</field_type>
+    <x>71</x>
+    <y>245</y>
+    <width>40</width>
+    <height>31</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+  <TranList>
+    <templatetranunkid>461</templatetranunkid>
+    <templateunkid>9</templateunkid>
+    <value>Guest Name: __________________________________</value>
+    <fieldunkid>104001</fieldunkid>
+    <name1>Custom Text</name1>
+    <name2>Custom Text</name2>
+    <name>Custom Text</name>
+    <section>4</section>
+    <field_type>0</field_type>
+    <x>0</x>
+    <y>246</y>
+    <width>243</width>
+    <height>32</height>
+    <align>16</align>
+    <font>Segoe UI</font>
+    <size>8</size>
+    <style>0</style>
+    <forecolor>-16777216</forecolor>
+    <backcolor>-1</backcolor>
+    <visible>true</visible>
+    <AUD>A</AUD>
+    <languageid>0</languageid>
+    <currencyid>1</currencyid>
+  </TranList>
+</NewDataSet>
